@@ -26,9 +26,9 @@
     "typebox": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "^0.80.10",
-    "@earendil-works/pi-coding-agent": "^0.80.10",
-    "@microsoft/tui-test": "0.0.4",
+    "@earendil-works/pi-ai": "^0.99.0",
+    "@earendil-works/pi-coding-agent": "^0.99.0",
+    "@microsoft/tui-test": "0.1.2",
     "@types/node": "^26.0.0",
     "typebox": "^1.1.38",
     "typescript": "^5.0.0"
